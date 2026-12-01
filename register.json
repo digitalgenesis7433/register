@@ -4,7 +4,7 @@
   "openrepos.org": {
     "sciinfra": {
       "repo": "https://github.com/SciINFRA/SciINFRA",
-      "target": "scinfra.github.io"
+      "target": "sciinfra.github.io"
     },
     "kubecell": {
       "repo": "https://github.com/taosher/KubeCell",
